@@ -1,0 +1,6 @@
+{
+  "name": "LEXUS GEO Tracker",
+  "description": "Google AI Overviewsおよび生成AI回答におけるLEXUS・lexus.jpの引用率・言及率・競合Share of Voiceを計測・可視化するAIO/GEO効果測定ダッシュボード。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
